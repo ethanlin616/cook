@@ -1,0 +1,43 @@
+<view class="container">
+  <!-- 日历头部 -->
+  <view class="calendar-header">
+    <view bindtap="onPrevMonth" class="icon-chevron"><text class="iconfont">&#xf053;</text></view>
+    <text class="page-title">{{currentMonth}}</text>
+    <view bindtap="onNextMonth" class="icon-chevron"><text class="iconfont">&#xf054;</text></view>
+  </view>
+  
+  <!-- 周日历 -->
+  <view class="calendar-week">
+    <view wx:for="{{weekDays}}" wx:key="index" class="calendar-day {{item.isToday ? 'today' : ''}}">
+      <text class="day-date">{{item.date}}</text>
+      <text class="day-week">{{item.day}}</text>
+    </view>
+  </view>
+  
+  <!-- 角色互动区 -->
+  <view class="role-section">
+    <text class="role-title">今天谁做饭？</text>
+    <view class="role-options">
+      <view class="role-option" bindtap="onRoleSelect" data-type="self">
+        <view class="role-icon">
+          <text class="iconfont">&#xf0f5;</text>
+        </view>
+        <text class="role-text">我要自己做饭</text>
+      </view>
+      <view class="role-option" bindtap="onRoleSelect" data-type="other">
+        <view class="role-icon">
+          <text class="iconfont">&#xf004;</text>
+        </view>
+        <text class="role-text">对方给我做</text>
+      </view>
+    </view>
+  </view>
+  
+  <!-- 烹饪热力图 -->
+  <view class="heatmap-section">
+    <text class="heatmap-title">2024年烹饪记录</text>
+    <view class="heatmap-grid">
+      <view wx:for="{{heatmapData}}" wx:key="index" class="heatmap-day level-{{item.level}}"></view>
+    </view>
+  </view>
+</view>

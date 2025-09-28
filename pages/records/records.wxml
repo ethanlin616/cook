@@ -1,0 +1,20 @@
+<view class="container">
+  <!-- 格言区域 -->
+  <view class="motto-section">
+    <text class="motto-text">{{motto}}</text>
+  </view>
+  
+  <!-- 无记录状态 -->
+  <view wx:if="{{!hasRecords}}" class="no-records">
+    <view class="no-records-icon">
+      <text class="iconfont">&#xf02d;</text>
+    </view>
+    <text class="no-records-text">暂无食记记录</text>
+    <text class="no-records-subtext">快去点菜页面添加你的第一道菜吧</text>
+  </view>
+  
+  <!-- 有记录状态 (这里可以根据实际需求添加记录列表) -->
+  <view wx:else class="records-list">
+    <!-- 这里将显示食记记录列表 -->
+  </view>
+</view>

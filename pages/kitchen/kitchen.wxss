@@ -1,0 +1,61 @@
+/* pages/kitchen/kitchen.wxss */
+.container {
+  height: 100vh;
+  box-sizing: border-box;
+  overflow-y: auto;
+  padding-bottom: 80px;
+}
+
+/* 厨房装饰区域 */
+.kitchen-decoration {
+  height: 180px;
+  background: linear-gradient(135deg, #FFF9F0, #FFF1E0);
+  border-radius: 0 0 30px 30px;
+  margin-bottom: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.kitchen-icon {
+  font-size: 80px;
+  color: var(--primary-color);
+  opacity: 0.8;
+}
+
+/* 功能网格 */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 0 16px;
+}
+
+.feature-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.feature-icon {
+  width: 64px;
+  height: 64px;
+  background: linear-gradient(135deg, #FFF9F0, #FFF1E0);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary-color);
+  font-size: 28px;
+  margin-bottom: 12px;
+  box-shadow: var(--shadow-light);
+}
+
+.feature-text {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-primary);
+}

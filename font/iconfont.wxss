@@ -1,0 +1,31 @@
+/* 这里可以引入你需要的字体图标，例如Font Awesome */
+/* 由于小程序不能直接引入外部字体文件，你需要将字体文件下载到本地后引用 */
+
+/* 字体图标示例定义 */
+.iconfont {
+  font-family: "iconfont" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 日历图标 */
+.icon-calendar:before {
+  content: "\f073";
+}
+
+/* 餐具图标 */
+.icon-cutlery:before {
+  content: "\f0f5";
+}
+
+/* 书籍图标 */
+.icon-book:before {
+  content: "\f02d";
+}
+
+/* 首页图标 */
+.icon-home:before {
+  content: "\f015";
+}

@@ -1,0 +1,27 @@
+<view class="container">
+  <!-- 搜索栏 -->
+  <view class="search-bar">
+    <text class="iconfont search-icon">&#xf002;</text>
+    <input type="text" class="search-input" placeholder="搜索菜品" value="{{searchText}}" bindinput="onSearchInput" />
+  </view>
+  
+  <!-- 分类标签 -->
+  <scroll-view scroll-x="true" class="category-tabs-container">
+    <view class="category-tabs">
+      <view wx:for="{{categories}}" wx:key="index" class="category-tab {{selectedCategory === index ? 'active' : ''}}" bindtap="onCategorySelect" data-index="{{index}}">
+        {{item}}
+      </view>
+    </view>
+  </scroll-view>
+  
+  <!-- 菜品网格 -->
+  <view class="dishes-grid">
+    <view wx:for="{{filteredDishes}}" wx:key="id" class="dish-card">
+      <image src="{{item.image}}" mode="aspectFill" class="dish-image" />
+      <view class="dish-info">
+        <text class="dish-name">{{item.name}}</text>
+        <view class="add-button" bindtap="onAddDish" data-id="{{item.id}}">+</view>
+      </view>
+    </view>
+  </view>
+</view>

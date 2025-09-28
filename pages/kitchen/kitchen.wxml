@@ -1,0 +1,18 @@
+<view class="container">
+  <!-- 厨房装饰区域 -->
+  <view class="kitchen-decoration">
+    <view class="kitchen-icon">
+      <text class="iconfont">&#xf015;</text>
+    </view>
+  </view>
+  
+  <!-- 功能网格 -->
+  <view class="features-grid">
+    <view wx:for="{{features}}" wx:key="id" class="feature-item" bindtap="onFeatureClick" data-id="{{item.id}}">
+      <view class="feature-icon">
+        <text class="iconfont">{{item.icon}}</text>
+      </view>
+      <text class="feature-text">{{item.text}}</text>
+    </view>
+  </view>
+</view>

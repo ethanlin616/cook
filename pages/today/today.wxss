@@ -1,0 +1,154 @@
+/* pages/today/today.wxss */
+.container {
+  padding: 16px;
+  height: 100vh;
+  box-sizing: border-box;
+  overflow-y: auto;
+  padding-bottom: 80px;
+}
+
+/* 日历头部 */
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.icon-chevron {
+  font-size: 16px;
+  color: var(--text-primary);
+}
+
+/* 周日历 */
+.calendar-week {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.calendar-day {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 22px;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.calendar-day.today {
+  background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+  color: white;
+}
+
+.day-date {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.day-week {
+  font-size: 11px;
+  margin-top: 2px;
+}
+
+/* 角色互动区 */
+.role-section {
+  background: linear-gradient(135deg, #FFF9F0, #FFF1E0);
+  border-radius: 20px;
+  padding: 24px;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.role-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: var(--text-primary);
+}
+
+.role-options {
+  display: flex;
+  justify-content: space-around;
+}
+
+.role-option {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 16px;
+  border-radius: 16px;
+  background-color: white;
+  width: 120px;
+  box-shadow: var(--shadow-light);
+  transition: all 0.3s ease;
+}
+
+.role-option:active {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-medium);
+}
+
+.role-icon {
+  width: 48px;
+  height: 48px;
+  background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.role-text {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+/* 热力图 */
+.heatmap-section {
+  background-color: var(--card-background);
+  border-radius: 20px;
+  padding: 20px;
+}
+
+.heatmap-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: var(--text-primary);
+}
+
+.heatmap-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+}
+
+.heatmap-day {
+  width: 16px;
+  height: 16px;
+  border-radius: 2px;
+  background-color: #E9ECEF;
+}
+
+.heatmap-day.level-1 {
+  background-color: #FFF3CD;
+}
+
+.heatmap-day.level-2 {
+  background-color: #FFE0B2;
+}
+
+.heatmap-day.level-3 {
+  background-color: #FFCC80;
+}
+
+.heatmap-day.level-4 {
+  background-color: var(--primary-color);
+}

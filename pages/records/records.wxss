@@ -1,0 +1,49 @@
+/* pages/records/records.wxss */
+.container {
+  padding: 16px;
+  height: 100vh;
+  box-sizing: border-box;
+  overflow-y: auto;
+  padding-bottom: 80px;
+}
+
+/* 格言区域 */
+.motto-section {
+  text-align: center;
+  padding: 30px 20px;
+  margin-bottom: 20px;
+}
+
+.motto-text {
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--text-primary);
+  line-height: 1.6;
+}
+
+/* 无记录状态 */
+.no-records {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 400px;
+  text-align: center;
+}
+
+.no-records-icon {
+  font-size: 80px;
+  color: #E0E0E0;
+  margin-bottom: 20px;
+}
+
+.no-records-text {
+  font-size: 16px;
+  color: var(--text-secondary);
+  margin-bottom: 12px;
+}
+
+.no-records-subtext {
+  font-size: 14px;
+  color: #9E9E9E;
+}
